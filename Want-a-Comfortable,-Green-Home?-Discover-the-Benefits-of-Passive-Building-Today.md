@@ -5,7 +5,9 @@ Passive Building refers to a construction technique that prioritizes energy effi
 In a Passive House or Passive Building, the structure is designed to maximize the use of natural resources such as sunlight and airflow, which helps minimize energy consumption. This results in a building that is energy-efficient, cost-effective, and environmentally friendly.
 ### How Does Passive Building Work?
 The principles of Passive Building revolve around five main elements that work together to create an energy-efficient home:
+
 _**1. Super Insulation**_
+
 Passive buildings are heavily insulated, ensuring minimal heat loss during the winter and preventing heat gain during the summer. High-quality materials such as thick layers of foam or cellulose insulation are used in walls, roofs, and floors. This insulation helps maintain a stable indoor temperature without the need for additional heating or cooling.
 _**2. Airtightness**_
 A critical feature of Passive Building is its airtight construction. Proper sealing of the home prevents warm air from escaping in winter and cool air from escaping in summer. The airtight design also helps prevent drafts, ensuring consistent indoor temperatures. An airtight house requires mechanical ventilation systems to ensure adequate airflow and indoor air quality.
